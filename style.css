@@ -1,0 +1,57 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    position: relative;
+}
+#vanta-bg {
+    height: 100vh;
+    overflow: hidden;
+    filter: brightness(0.7);
+}
+.weather-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.weather-content h1 {
+    font-size: 38px;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.weather-content input {
+    width: 18rem;
+    padding: 15px 10px; 
+    box-shadow: 2px 2px 4px skyblue;
+    outline: none;
+    margin-top: 40px;
+}
+.weather-content input, button {
+    border: none;
+    border-radius: 5px;
+}
+.weather-content button {
+    padding: 10px 8px;
+    background-color: gold;
+    margin-left: 20px;
+    font-weight: bold;
+    box-shadow: 2px 2px 4px black;
+    cursor: pointer;
+}
+.weather-content button:hover {
+    background-color: goldenrod;
+}
+.weather-result h2 {
+    color: whitesmoke;
+    font-size: 35px;
+    font-weight: 900;
+    margin: 40px 0 8px 0;
+}
+@media(max-width:446px) {
+    .weather-content button {
+        margin-top: 20px;
+    }
+}
